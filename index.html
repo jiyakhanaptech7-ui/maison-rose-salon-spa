@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison Rosé — Luxury Beauty Salon &amp; Holistic Spa</title>
+  <meta name="description" content="Maison Rosé is a pink, white, and rose-gold beauty salon and holistic spa offering bespoke facials, couture hair artistry, spa packages, and online appointment booking." />
+  <meta name="theme-color" content="#c88a7e" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Maison Rosé — Beauty Salon &amp; Holistic Spa" />
+  <meta property="og:description" content="Timeless radiance crafted in rose &amp; silk. Explore our curated services, luxury spa packages, team artisans, and instant appointment booking." />
+  <meta property="og:type" content="website" />
+
+  <!-- Inline SVG Rose-Gold Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FAF0EE' stroke='%23C88A7E' stroke-width='2.5'/%3E%3Cpath d='M32 16c4 7 11 10 11 18a11 11 0 0 1-22 0c0-8 7-11 11-18Z' fill='none' stroke='%239F6054' stroke-width='2.2'/%3E%3Ccircle cx='32' cy='35' r='3.5' fill='%23C88A7E'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Ribbon -->
+  <div class="announcement-bar">
+    <strong>Complimentary Rose Quartz Consultation</strong> &amp; Hibiscus Tea with Every Curated Spa Package • Reserve Your Sanctuary Today
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-logo" aria-label="Maison Rosé Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3c3 5 7 7.5 7 12a7 7 0 1 1-14 0c0-4.5 4-7 7-12Z"></path>
+            <circle cx="12" cy="15" r="2"></circle>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Maison Rosé</span>
+          <span class="brand-sub">Salon &amp; Spa</span>
+        </span>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#team">Our Team</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#booking">Appointments</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="bookings-pill" id="openBookingsBtn" aria-label="View my saved appointments">
+          <span>My Bookings</span>
+          <span class="bookings-count" id="bookingsCount">0</span>
+        </button>
+        <a href="#booking" class="btn btn--primary btn--sm">Book Now</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuOpen" aria-label="Open navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <div class="mobile-nav-panel">
+      <button type="button" class="mobile-nav-close" id="mobileMenuClose" aria-label="Close navigation menu">&times;</button>
+      <ul class="mobile-nav-links">
+        <li><a href="#services" class="mobile-link">Services</a></li>
+        <li><a href="#packages" class="mobile-link">Spa Packages</a></li>
+        <li><a href="#team" class="mobile-link">Meet Our Team</a></li>
+        <li><a href="#reviews" class="mobile-link">Client Reviews</a></li>
+        <li><a href="#booking" class="mobile-link">Book Appointment</a></li>
+      </ul>
+      <a href="#booking" class="btn btn--primary btn--full mobile-link">Reserve a Ritual</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal is-visible">
+          <div class="hero-badge">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            <span>Pink, White &amp; Rose-Gold Sanctuary</span>
+          </div>
+          <h1 class="hero-title">
+            Timeless Radiance, Crafted in <em>Rose &amp; Silk</em>
+          </h1>
+          <p class="hero-desc">
+            Step into a serene architectural haven where clinical skincare, couture hair artistry, and botanical spa rituals unite for effortless luminosity.
+          </p>
+          <div class="hero-cta">
+            <a href="#booking" class="btn btn--primary">Book an Appointment</a>
+            <a href="#packages" class="btn btn--secondary">Explore Spa Packages</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="hero-stat-num">4.9 ★</div>
+              <div class="hero-stat-label">420+ Verified Reviews</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">12+</div>
+              <div class="hero-stat-label">Curated Rituals</div>
+            </div>
+            <div>
+              <div class="hero-stat-num">100%</div>
+              <div class="hero-stat-label">Botanical &amp; Cruelty-Free</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal is-visible">
+          <div class="hero-frame">
+            <img src="assets/images/hero-salon.jpg" alt="Maison Rosé luxury pink velvet, white marble, and rose-gold beauty salon interior" />
+          </div>
+          <a href="#booking" class="hero-floating-card">
+            <span class="hero-floating-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="3"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </span>
+            <span>
+              <span class="hero-floating-title" style="display:block;">Today's Availability</span>
+              <span class="hero-floating-sub">Next opening at 02:00 PM →</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ambiance Pillars -->
+    <section class="ambiance-strip" aria-label="Salon Highlights">
+      <div class="container ambiance-grid">
+        <div class="ambiance-item">
+          <span class="ambiance-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </span>
+          <div>
+            <h3>Clean Luxury Formulas</h3>
+            <p>Organic damask rose &amp; vegan actives</p>
+          </div>
+        </div>
+        <div class="ambiance-item">
+          <span class="ambiance-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"></path>
+            </svg>
+          </span>
+          <div>
+            <h3>Unhurried Care</h3>
+            <p>Private suites &amp; calm pacing</p>
+          </div>
+        </div>
+        <div class="ambiance-item">
+          <span class="ambiance-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <circle cx="12" cy="8" r="5"></circle>
+              <path d="M20 21a8 8 0 0 0-16 0"></path>
+            </svg>
+          </span>
+          <div>
+            <h3>Master Artisans</h3>
+            <p>Internationally certified specialists</p>
+          </div>
+        </div>
+        <div class="ambiance-item">
+          <span class="ambiance-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <circle cx="12" cy="12" r="9"></circle>
+              <polyline points="12 7 12 12 15 14"></polyline>
+            </svg>
+          </span>
+          <div>
+            <h3>Instant Scheduling</h3>
+            <p>Real-time calendar &amp; instant code</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Menu Section -->
+    <section class="section section--white" id="services">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Signature Menu</span>
+          <h2 class="section-title">Bespoke <em>Beauty &amp; Spa</em> Services</h2>
+          <p class="section-subtitle">
+            Select a category to browse treatments, or click <strong>Book This</strong> on any ritual to pre-fill your appointment instantly.
+          </p>
+        </div>
+
+        <div class="filter-tabs" id="serviceFilterTabs" role="tablist" aria-label="Filter services by category">
+          <button type="button" class="filter-tab active" data-category="all" role="tab" aria-selected="true">All Services</button>
+          <button type="button" class="filter-tab" data-category="hair" role="tab" aria-selected="false">Hair &amp; Styling</button>
+          <button type="button" class="filter-tab" data-category="facial" role="tab" aria-selected="false">Facial &amp; Skin Spa</button>
+          <button type="button" class="filter-tab" data-category="nails" role="tab" aria-selected="false">Nails &amp; Lashes</button>
+          <button type="button" class="filter-tab" data-category="wellness" role="tab" aria-selected="false">Body &amp; Wellness</button>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <!-- Populated dynamically via app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Spa Packages Section -->
+    <section class="section section--blush" id="packages">
+      <div class="container">
+        <div class="packages-showcase reveal">
+          <div>
+            <span class="eyebrow">Curated Bundles</span>
+            <h2 class="section-title">Indulgent <em>Spa Packages</em></h2>
+            <p class="section-subtitle">
+              Designed for full-day rejuvenation, bridal preparation, or radiant weekend resets—each curated package pairs complementary rituals at privileged savings.
+            </p>
+          </div>
+          <div class="sanctuary-perk-card">
+            <div class="sanctuary-perk-badge">Every Package Includes</div>
+            <ul class="sanctuary-perk-list">
+              <li><span aria-hidden="true">✦</span><span>Complimentary Rose Quartz Skin &amp; Scalp Consultation</span></li>
+              <li><span aria-hidden="true">✦</span><span>Organic Damask Hibiscus Tea &amp; Rose Macaron Service</span></li>
+              <li><span aria-hidden="true">✦</span><span>Private Heated-Marble Sanctuary Suite Access</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="packages-grid" id="packagesGrid">
+          <!-- Populated dynamically via app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Members Section -->
+    <section class="section section--white" id="team">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Meet Our Artisans</span>
+          <h2 class="section-title">Hands Dedicated to <em>Your Glow</em></h2>
+          <p class="section-subtitle">
+            Every treatment at Maison Rosé is performed by a seasoned specialist who tailors formulas, pressure, and tones uniquely to you.
+          </p>
+        </div>
+
+        <div class="team-spotlight reveal">
+          <div class="team-spotlight-photo">
+            <img src="assets/images/team-camille.jpg" alt="Camille Laurent — Lead Holistic Spa Therapist at Maison Rosé" />
+          </div>
+          <div class="team-spotlight-content">
+            <span class="eyebrow">Artisan Spotlight</span>
+            <h3 class="team-spotlight-title">“True beauty ritual feels unhurried, deeply restorative, and tailored to the quiet details.”</h3>
+            <p class="team-spotlight-text">
+              Led by our senior specialists across holistic skin therapy, editorial hair color, botanical body work, and precision nail artistry, Maison Rosé pairs European atelier training with organic rosewater formulations.
+            </p>
+            <div class="team-spotlight-meta">
+              <div>
+                <strong>Camille Laurent</strong>
+                <span>Lead Holistic Spa Therapist • 8+ Years Experience</span>
+              </div>
+              <button type="button" class="btn btn--secondary btn--sm select-specialist-btn" data-spec-id="camille">
+                Book with Camille →
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-grid" id="teamGrid">
+          <!-- Populated dynamically via app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointment Booking Section -->
+    <section class="section section--blush" id="booking">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Reserve Your Visit</span>
+          <h2 class="section-title">Book Your <em>Sanctuary Appointment</em></h2>
+          <p class="section-subtitle">
+            Choose your preferred treatment or package, select your specialist and time slot, and receive an instant reservation confirmation.
+          </p>
+        </div>
+
+        <div class="booking-layout">
+          <!-- Left Live Summary & Studio Info -->
+          <aside class="booking-sidebar">
+            <div class="booking-summary-card reveal">
+              <div class="summary-header">
+                <h3>Reservation Summary</h3>
+                <span class="summary-live-tag">Live Preview</span>
+              </div>
+              <div class="summary-rows">
+                <div class="summary-row">
+                  <span>Treatment</span>
+                  <strong id="summaryTreatment">Rose Quartz Sculpting Facial</strong>
+                </div>
+                <div class="summary-row">
+                  <span>Specialist</span>
+                  <strong id="summarySpecialist">Elena Vance</strong>
+                </div>
+                <div class="summary-row">
+                  <span>Duration</span>
+                  <strong id="summaryDuration">75 mins</strong>
+                </div>
+                <div class="summary-row">
+                  <span>Date &amp; Time</span>
+                  <strong id="summaryDateTime">Select date &amp; slot</strong>
+                </div>
+              </div>
+              <div class="summary-total">
+                <span>Estimated Total</span>
+                <span class="summary-total-price" id="summaryPrice">$155</span>
+              </div>
+            </div>
+
+            <div class="studio-info-card reveal">
+              <h4>Sanctuary Etiquette &amp; Hours</h4>
+              <ul class="info-list">
+                <li><strong>Location:</strong> 248 Rosewater Promenade, Suite 4B</li>
+                <li><strong>Concierge:</strong> +1 (555) 284-7910</li>
+                <li><strong>Tue – Fri:</strong> 9:30 AM – 8:00 PM</li>
+                <li><strong>Sat – Sun:</strong> 9:00 AM – 6:30 PM</li>
+                <li><strong>Arrival:</strong> Please arrive 10 minutes early for your complimentary hibiscus rose tea.</li>
+              </ul>
+            </div>
+          </aside>
+
+          <!-- Right Interactive Booking Form -->
+          <form class="booking-form-card reveal" id="bookingForm" novalidate>
+            <div class="form-grid">
+              <div class="form-group form-group--full">
+                <label class="form-label" for="bookingItemSelect">Service or Spa Package *</label>
+                <select class="form-control" id="bookingItemSelect" name="treatment" required>
+                  <!-- Populated dynamically with Services & Packages optgroups -->
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="specialistSelect">Preferred Artisan</label>
+                <select class="form-control" id="specialistSelect" name="specialist">
+                  <option value="any">Any Available Artisan</option>
+                  <!-- Populated dynamically -->
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="bookingDate">Preferred Date *</label>
+                <div class="date-quick-picks" id="dateQuickPicks">
+                  <button type="button" class="quick-chip active" data-offset="0">Today</button>
+                  <button type="button" class="quick-chip" data-offset="1">Tomorrow</button>
+                  <button type="button" class="quick-chip" data-offset="3">In 3 Days</button>
+                </div>
+                <input type="date" class="form-control" id="bookingDate" name="date" required />
+                <span class="form-error" id="dateError">Please select a valid upcoming date.</span>
+              </div>
+
+              <div class="form-group form-group--full">
+                <span class="form-label">Select Time Slot *</span>
+                <div class="time-slots-grid" id="timeSlotsGrid" role="radiogroup" aria-label="Available appointment times">
+                  <!-- Populated dynamically -->
+                </div>
+                <span class="form-error" id="timeError">Please choose an available time slot.</span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="clientName">Full Name *</label>
+                <input type="text" class="form-control" id="clientName" name="clientName" placeholder="e.g., Zara Siddiqui" required />
+                <span class="form-error" id="nameError">Please enter your full name.</span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="clientPhone">Phone Number *</label>
+                <input type="tel" class="form-control" id="clientPhone" name="clientPhone" placeholder="+1 (555) 012-3456" required />
+                <span class="form-error" id="phoneError">Please enter a valid phone number.</span>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label class="form-label" for="clientEmail">Email Address *</label>
+                <input type="email" class="form-control" id="clientEmail" name="clientEmail" placeholder="you@example.com" required />
+                <span class="form-error" id="emailError">Please enter a valid email address.</span>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label class="form-label" for="clientNotes">Skin Sensitivities or Special Requests</label>
+                <textarea class="form-control" id="clientNotes" name="notes" placeholder="Optional: fragrance preferences, bridal date, pressure intensity..."></textarea>
+              </div>
+
+              <div class="form-group form-group--full">
+                <button type="submit" class="btn btn--primary btn--full">Confirm Reservation</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section class="section section--white" id="reviews">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Client Love</span>
+          <h2 class="section-title">Stories of <em>Serenity &amp; Glow</em></h2>
+          <p class="section-subtitle">
+            Read verified reflections from our guests or share your own experience at Maison Rosé.
+          </p>
+        </div>
+
+        <div class="reviews-overview reveal">
+          <div class="rating-hero">
+            <div class="rating-score" id="avgRatingScore">5.0</div>
+            <div>
+              <div class="rating-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <div class="rating-meta"><strong id="totalReviewsCount">6</strong> verified guest reviews • 99% would recommend</div>
+            </div>
+          </div>
+          <button type="button" class="btn btn--primary" id="openReviewModalBtn">+ Write a Review</button>
+        </div>
+
+        <div class="reviews-actions-bar">
+          <div class="filter-tabs" id="reviewFilterTabs" role="tablist" aria-label="Filter reviews by treatment type">
+            <button type="button" class="filter-tab active" data-category="all">All Reviews</button>
+            <button type="button" class="filter-tab" data-category="packages">Spa Packages</button>
+            <button type="button" class="filter-tab" data-category="facial">Facials</button>
+            <button type="button" class="filter-tab" data-category="hair">Hair</button>
+            <button type="button" class="filter-tab" data-category="nails">Nails</button>
+            <button type="button" class="filter-tab" data-category="wellness">Wellness</button>
+          </div>
+        </div>
+
+        <div class="reviews-grid" id="reviewsGrid">
+          <!-- Populated dynamically via app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- VIP Club Section -->
+    <section class="section section--blush" id="contact">
+      <div class="container">
+        <div class="vip-banner reveal">
+          <div>
+            <span class="eyebrow">Rosé Privilege Club</span>
+            <h2 class="section-title" style="font-size: clamp(1.9rem, 3vw, 2.5rem);">
+              Receive Seasonal Rituals &amp; <em>15% Off</em> Your First Visit
+            </h2>
+            <p class="section-subtitle">
+              Join our private list for early access to bridal suite bookings, seasonal rosewater facial drops, and members-only pampering evenings.
+            </p>
+          </div>
+          <form class="vip-form" id="vipForm">
+            <label for="vipEmail" class="sr-only" style="position:absolute;left:-9999px;">Email Address</label>
+            <input type="email" id="vipEmail" placeholder="Enter your email address" required />
+            <button type="submit" class="btn btn--primary">Join the Club</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand-logo">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 3c3 5 7 7.5 7 12a7 7 0 1 1-14 0c0-4.5 4-7 7-12Z"></path>
+                <circle cx="12" cy="15" r="2"></circle>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">Maison Rosé</span>
+              <span class="brand-sub">Salon &amp; Spa</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            A calm pink, white, and rose-gold sanctuary devoted to clean botanical skincare, luminous hair craft, and restorative spa rituals.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="#services">Signature Services</a></li>
+            <li><a href="#packages">Spa Packages</a></li>
+            <li><a href="#team">Our Artisans</a></li>
+            <li><a href="#reviews">Customer Reviews</a></li>
+            <li><a href="#booking">Book Appointment</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Popular Rituals</h3>
+          <ul class="footer-links">
+            <li><a href="#services" data-quick-cat="facial">24K Rose-Gold Facial</a></li>
+            <li><a href="#services" data-quick-cat="hair">Champagne Balayage</a></li>
+            <li><a href="#packages">The Rose-Gold Sanctuary</a></li>
+            <li><a href="#packages">Royal Bridal Suite</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Visit Us</h3>
+          <ul class="footer-links">
+            <li>248 Rosewater Promenade, Suite 4B</li>
+            <li>concierge@maisonrose.studio</li>
+            <li>+1 (555) 284-7910</li>
+            <li>Tue – Sun • By Appointment &amp; Walk-In</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear">2026</span> Maison Rosé Beauty Salon &amp; Spa. All rights reserved.</span>
+        <span>Crafted with Rose, Silk &amp; Care</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking Confirmation Modal -->
+  <div class="modal-backdrop" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle">
+    <div class="modal-card" style="text-align: center;">
+      <button type="button" class="modal-close" data-close-modal="confirmModal" aria-label="Close confirmation">&times;</button>
+      <div class="confirmation-icon" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+      </div>
+      <h3 class="section-title" id="confirmModalTitle" style="font-size: 2rem;">Sanctuary Reserved</h3>
+      <p style="color: var(--ink-secondary); font-size: 0.92rem; margin-top: 0.35rem;">
+        Your appointment has been scheduled. We look forward to welcoming you.
+      </p>
+      <div class="confirm-code" id="confirmRefCode">MR-0000</div>
+      <div class="confirm-details" id="confirmDetailsBox"></div>
+      <div class="confirm-actions">
+        <button type="button" class="btn btn--secondary" style="flex:1;" id="downloadIcsBtn">Add to Calendar (.ics)</button>
+        <button type="button" class="btn btn--primary" style="flex:1;" data-close-modal="confirmModal">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- My Saved Bookings Modal -->
+  <div class="modal-backdrop" id="bookingsListModal" role="dialog" aria-modal="true" aria-labelledby="bookingsListTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal="bookingsListModal" aria-label="Close bookings list">&times;</button>
+      <h3 class="section-title" id="bookingsListTitle" style="font-size: 1.9rem;">My Appointments</h3>
+      <p style="color: var(--ink-secondary); font-size: 0.88rem; margin-top: 0.25rem;">
+        Your saved reservations on this browser.
+      </p>
+      <div class="saved-bookings-list" id="savedBookingsContainer"></div>
+    </div>
+  </div>
+
+  <!-- Write Review Modal -->
+  <div class="modal-backdrop" id="reviewModal" role="dialog" aria-modal="true" aria-labelledby="reviewModalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal="reviewModal" aria-label="Close review modal">&times;</button>
+      <h3 class="section-title" id="reviewModalTitle" style="font-size: 1.9rem;">Share Your Experience</h3>
+      <p style="color: var(--ink-secondary); font-size: 0.88rem; margin: 0.25rem 0 1.25rem;">
+        Your review is published immediately to our guest wall.
+      </p>
+      <form id="reviewForm" class="form-grid" style="grid-template-columns: 1fr;">
+        <div class="form-group">
+          <span class="form-label">Your Rating *</span>
+          <div class="star-picker" id="starPicker" role="radiogroup" aria-label="Star rating">
+            <button type="button" class="star-picker-btn active" data-rating="1" aria-label="1 star">★</button>
+            <button type="button" class="star-picker-btn active" data-rating="2" aria-label="2 stars">★</button>
+            <button type="button" class="star-picker-btn active" data-rating="3" aria-label="3 stars">★</button>
+            <button type="button" class="star-picker-btn active" data-rating="4" aria-label="4 stars">★</button>
+            <button type="button" class="star-picker-btn active" data-rating="5" aria-label="5 stars">★</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="reviewerName">Your Name *</label>
+          <input type="text" class="form-control" id="reviewerName" placeholder="e.g., Ayesha Khan" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="reviewCategory">Treatment Category *</label>
+          <select class="form-control" id="reviewCategory" required>
+            <option value="packages">Spa Package</option>
+            <option value="facial">Facial &amp; Skin Spa</option>
+            <option value="hair">Hair &amp; Styling</option>
+            <option value="nails">Nails &amp; Lashes</option>
+            <option value="wellness">Body &amp; Wellness</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="reviewTreatment">Treatment Enjoyed *</label>
+          <input type="text" class="form-control" id="reviewTreatment" placeholder="e.g., Rose Quartz Sculpting Facial" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="reviewQuote">Your Review *</label>
+          <textarea class="form-control" id="reviewQuote" placeholder="Tell others what made your visit memorable..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Publish Review</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Banner -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
